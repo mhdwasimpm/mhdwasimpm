@@ -23,6 +23,16 @@ Through hands-on projects and internship experience, I have gained practical exp
 
 ---
 
+## 🎯 Current Focus
+
+- Security Operations (SOC)
+- Threat Detection & Incident Response
+- SIEM & SOAR Technologies
+- Threat Intelligence
+- Defensive Security
+
+---
+
 ## 🛡 Certifications
 
 * Associate of ISC2 (CISSP Passed)
